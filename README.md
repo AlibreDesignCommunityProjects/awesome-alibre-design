@@ -98,6 +98,12 @@ Source repositories, scripts, utilities, and add-ons related to Alibre Design. S
 - [Alibre Add-on Manager](https://www.alibre.com/forum/index.php?threads/and-one-add-on-to-rule-them-all-alibre-add-on-manager.27120/) - Community add-on for managing other Alibre Design add-ons.
 - [ZDBase DMS/PDM](https://www.alibre.com/forum/index.php?threads/zdbase-dms-pdm-for-alibre-design-and-atom3d.22283/) - Document and product-data management for Alibre Design and Atom3D.
 
+- [TimePilot](https://www.alibre.com/forum/index.php?threads/timepilot-free-tool-that-tracks-how-long-you-work-with-alibre-design.27276/#post-188593) - Free tool that tracks how long you work with Alibre Design.
+- [LibPilot](https://www.alibre.com/forum/index.php?threads/libpilot-move-part-generator-libraries-into-the-alibre-toolbox-free-tool.27279/) - Move Part Generator libraries into the Alibre Toolbox (free tool).
+- [AXPilot](https://www.alibre.com/forum/index.php?threads/axpilot-%E2%80%93-align-imported-and-native-parts-in-alibre-free.27278/) – Align imported and native parts in Alibre (free).
+- [STEP Pilot](https://www.alibre.com/forum/index.php?threads/step-pilot-free-tool-to-check-repair-and-clean-up-step-files-before-import.27277/) - Free tool to check, repair and clean up STEP files before import.
+- [Three free add-ons for Alibre Design](https://www.alibre.com/forum/index.php?threads/three-free-add-ons-for-alibre-design-%E2%80%93-export-parts-send-to-slicer-3dconnexion-keys.27260/) – Export Parts, Send to Slicer, 3Dconnexion Keys.
+
 ### Commercial Add-ons
 
 - [LGP Renderer for Alibre Design](https://liquidgravity.us/store_test/index.php/lgp-renderer-for-alibre-design/) - Renderer add-on for Alibre Design from Liquid Gravity Productions. [Forum](https://www.alibre.com/forum/index.php?threads/lgp-renderer-add-on-for-alibre-design.27071/).
